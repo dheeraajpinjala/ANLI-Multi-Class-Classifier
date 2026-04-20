@@ -1,0 +1,34 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model weights (too large for git)
+models/
+*.zip
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Data (loads from HuggingFace)
+data/
+
+# Old results
+modernbert-base-nli-results/
+ynie-roberta-large-anli-r2/
+zero_shot_comparison/
+roberta-base-anli-r2/
+deberta-v3-base-anli-r2/
+deberta-v3-base-focal-anli-r2/
+ynie-roberta-large-focal-anli-r2/
+deberta-v3-large-focal-anli-r2/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
