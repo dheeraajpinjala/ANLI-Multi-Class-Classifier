@@ -32,4 +32,3 @@ Notebooks are designed for Google Colab with a T4 GPU. The dataset loads directl
 ## Author
 
 Dheeraaj Pinjala - MS Computer Science, Northeastern University
-# ANLI-Multi-Class-Classifier
